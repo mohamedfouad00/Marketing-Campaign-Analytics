@@ -19,13 +19,13 @@ This project leverages campaign data to provide actionable insights for marketin
 - **$51.84K** average customer income
 - **0.5%** complaint ratio (low operational risk)
 
-  ##  Navigation Pane
+## Navigation Pane
 
-- **New to this project?** See [Getting Started](#-getting-started)
-- **Want to run queries?** Check [SQL Queries](#-sql-queries)
-- **Looking for dashboards?** View [Dashboards](#-dashboards)
-- **Looking for resources?** View [Reference Resources](#Reference-Resources)
-- **Need to contact or reaching me?** View [Support & Contact](#support--contact)
+- **New to this project?** See [Getting Started](#getting-started)
+- **Want to run queries?** Check [SQL Queries](#sql-queries)
+- **Looking for dashboards?** View [Dashboards](#dashboards)
+- **Looking for resources?** View [Reference Resources](#reference-resources)
+- **Need to get in touch?** View [Support & Contact](#support--contact)
 
 
 ##  Key Insights
